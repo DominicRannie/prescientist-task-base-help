@@ -1,0 +1,31 @@
+/* Accent and small helpers for the help site. Colours come from the Material palette set in mkdocs.yml. */
+
+.md-typeset .grid.cards > ul > li {
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover {
+  border-color: var(--md-accent-fg-color);
+}
+
+/* Shown until the real screenshot is added to docs/assets/ */
+.md-typeset .screenshot-placeholder {
+  display: block;
+  margin: 1em 0;
+  padding: 1.2em 1em;
+  border: 2px dashed var(--md-default-fg-color--lighter);
+  border-radius: 6px;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.8em;
+  text-align: center;
+}
+
+.md-typeset .last-updated {
+  margin-top: 2.5em;
+  color: var(--md-default-fg-color--light);
+  font-size: 0.75em;
+}
+
+.md-typeset table:not([class]) th {
+  white-space: nowrap;
+}

@@ -1,0 +1,79 @@
+site_name: Task Base Help
+site_description: How to plan sprints and manage tasks in the Letters to a Pre-Scientist task base.
+copyright: Help pages for the Letters to a Pre-Scientist task base.
+
+theme:
+  name: material
+  language: en
+  features:
+    - navigation.sections
+    - navigation.indexes
+    - navigation.top
+    - navigation.footer
+    - search.highlight
+    - search.suggest
+    - toc.follow
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: indigo
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+
+plugins:
+  - search
+
+markdown_extensions:
+  - admonition
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+
+extra_css:
+  - stylesheets/extra.css
+
+# Pages with `status: coming-soon` in their top block get a marker in the navigation.
+extra:
+  status:
+    coming-soon: Coming soon
+
+# The nav is the table of contents. One line per page.
+nav:
+  - Home: index.md
+  - Start here:
+      - What the task base does: start-here/what-the-task-base-does.md
+      - Words we use: start-here/words-we-use.md
+      - The interfaces: start-here/the-interfaces.md
+      - Quick links: start-here/quick-links.md
+      - Getting help: start-here/getting-help.md
+  - Sprint planning:
+      - Set up an objective: sprint-planning/set-up-an-objective.md
+      - Plan an objective's cycle: sprint-planning/plan-a-cycle.md
+      - Use the backlog: sprint-planning/use-the-backlog.md
+      - Set up a sprint: sprint-planning/set-up-a-sprint.md
+      - Set each person's hours: sprint-planning/set-capacity.md
+      - Add sprint goals: sprint-planning/add-sprint-goals.md
+      - Start a sprint: sprint-planning/start-a-sprint.md
+      - Complete a sprint: sprint-planning/complete-a-sprint.md
+  - Tasks:
+      - Add a task: tasks/add-a-task.md
+      - Use My day: tasks/use-my-day.md
+      - Start and finish a task: tasks/start-and-finish-a-task.md
+      - Mark a task as blocked: tasks/mark-a-task-as-blocked.md
+      - Automated tasks: tasks/automated-tasks.md
+  - Oversight:
+      - See how a sprint is going: oversight/sprint-health.md
+      - Find finished work: oversight/find-finished-work.md
+  - Coming soon:
+      - What is planned: coming-soon/index.md
