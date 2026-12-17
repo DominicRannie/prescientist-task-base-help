@@ -1,7 +1,7 @@
 ---
 title: Use My day
 description: What each part of the My day screen shows.
-last_updated: 2026-12-15
+last_updated: 2026-12-17
 ---
 
 # Use My day
@@ -41,6 +41,8 @@ Your tasks, grouped by when they are due.
 
 Use the buttons above the list to show only Overdue, Today, Blocked, or Urgent or high.
 
+The last button, **Completed yesterday**, shows the tasks you finished on the previous working day. On a Monday it reads **Completed since Friday** and covers Friday to Sunday.
+
 Each task shows its priority, due date, estimate and objective. A blocked task shows the reason.
 
 ## Start and finish from here
@@ -58,7 +60,13 @@ On the right, **Sprint goals** lists the goals of the active sprint with the sha
 
 **Example.** On Monday 14 December your screen reads "6 tasks overdue" on red. You press Start task on the first one, finish it, and press Mark done. The headline changes to "5 tasks overdue", and the task appears under Done this sprint if it was in the sprint.
 
+## At stand-up
+
+My day has everything you need for your turn at stand-up: what you are focusing on today, what is in progress, what you finished since the last stand-up, and what is blocked.
+
+**Example.** On Tuesday morning you press Completed yesterday and read out the two tasks you finished on Monday. Then you press Blocked and name the one task you are waiting on.
+
 !!! note "Dates follow Eastern time"
     "Today" on this screen is today in New York.
 
-<p class="last-updated">Last updated: 15 December 2026</p>
+<p class="last-updated">Last updated: 17 December 2026</p>

@@ -1,49 +1,51 @@
 ---
 title: Add a task
-description: Add a task from the form, from a cycle or from a sprint.
-last_updated: 2026-12-15
+description: Add a task to the backlog, to a cycle or to a sprint, and what the base fills in for you.
+last_updated: 2026-12-17
 ---
 
 # Add a task
 
-A **task** is one piece of work for one person. Every task belongs to an objective.
+A **task** is one piece of work for one person. Every task belongs to an objective and has a due date.
 
 ## Three places to add a task
 
 | Start from | Use it when | What is filled in for you |
 |---|---|---|
-| The **New task** form | You are adding a task from anywhere | Nothing |
+| **Backlog**, with **Add task to backlog** | Something has come up and it is not planned into a sprint yet | You as the assignee |
 | A **cycle**, with **Add task** | You are planning an objective | The objective and the cycle |
-| A **sprint** or a **sprint goal** | You are in sprint planning and the task does not exist yet | The sprint, and the goal if you started from one |
+| A **sprint** | You are in sprint planning and the task does not exist yet | The sprint |
 
 ## What to fill in
 
-| Field | What to enter |
-|---|---|
-| **Task** | What needs doing, starting with a verb. "Score teacher applications". |
-| **Objective** | The area of work this belongs to. |
-| **Assignee** | The one person who will do it. |
-| **Due Date** | The day it must be finished. |
-| **Estimate (Hours)** | Your best guess at the hours it will take. Sprint planning adds these up. |
-| **Priority** | Urgent, High or Normal. Leave it as Normal unless it truly is not. |
-| **Work Type** | Sprint work for planned tasks. |
-| **Description** | Anything the assignee needs to know. |
+| Field | Needed? | What to enter |
+|---|---|---|
+| **Task** | Yes | What needs doing, starting with a verb. "Score teacher applications". No dates or months in the name. |
+| **Objective** | Yes | The objective this task contributes to. If none fits, ask a lead before a new one is made. |
+| **Priority** | Yes | How much it matters. Urgent means it needs doing today. |
+| **Due Date** | Yes | The date it must be done by. |
+| **Description** | No | What done looks like, and anything the person doing it needs to know. |
+| **Resource Link** | No | A link to the guide, page or document the task needs. |
+| **Assignee** | No | Who will do it. Leave empty if that will be decided at planning. |
+| **Estimate (Hours)** | No | Your best guess in hours. 0.5 is half an hour. Sprint planning adds these up. |
+| **Blocked By** | No | A task that must be finished before this one can start. |
 
-Leave **Sprint** empty unless you are adding the task straight into a sprint. A task with no sprint goes to the [backlog](../sprint-planning/use-the-backlog.md).
+When you add a task from a sprint, the form also has **Sprint** and **Sprint Goal**. The sprint goal list shows only the goals of that sprint. Leave it empty if the task does not belong to a goal.
+
+You are not asked for a work type. A task you add is **Sprint work**.
 
 ## What the base fills in
 
-- **The cycle.** If you choose an objective and no cycle, the base puts the task in that objective's Active cycle. If none is Active, it uses the one in Planning.
+- **The cycle.** The base puts the task in the cycle of its objective whose dates contain the task's due date. If no cycle covers that date, it uses the objective's Active cycle. If none is Active, it uses the one in Planning.
 - **The objective.** If you start from a cycle, the base fills in the objective.
-- **The team.** A task belongs to the team that owns its objective. You do not choose it.
+- **The team.** A task belongs to the team of its objective. You do not choose it.
 
-**Example.** You add "Order thank-you cards" and choose the objective *Volunteer gratitude*. A moment later the task shows the cycle "Volunteer gratitude · 2026-27".
+**Example.** *Teacher selection* has a cycle running from 1 February to 28 May. In December you add "Draft the application form" with a due date of 10 February. A moment later the task shows the cycle "Teacher selection · 2026-27", because 10 February falls inside it.
 
-!!! warning "When an objective has two open cycles"
-    Today the base picks the Active cycle. For a monthly objective with two months open at once, check that the task landed in the right month, and change the cycle by hand if not. A better rule is planned.
+Changing a task's due date later does not move it to another cycle. Change the cycle by hand if it should move.
 
 ## A task with no objective
 
-Do not leave the objective empty. A task with no objective belongs to no team, so it does not appear on any team's screens.
+The form will not let you leave the objective empty. A task with no objective belongs to no team, so it would not appear on any team's screens.
 
-<p class="last-updated">Last updated: 15 December 2026</p>
+<p class="last-updated">Last updated: 17 December 2026</p>
